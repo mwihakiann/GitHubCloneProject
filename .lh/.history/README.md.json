@@ -1,0 +1,18 @@
+{
+    "sourceFile": ".history/README.md",
+    "activeCommit": 0,
+    "commits": [
+        {
+            "activePatchIndex": 0,
+            "patches": [
+                {
+                    "date": 1757271010621,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n"
+                }
+            ],
+            "date": 1757271010620,
+            "name": "Commit-0",
+            "content": "This is the description of my repo"
+        }
+    ]
+}
